@@ -1,5 +1,3 @@
-# Lucas-Sousa-Garcia
-
 # <u>*Bem Vindos ao meu GitHub!*</u>
 
 👾Me chamo, Lucas... mas pode me chamar de *Perivaldo*.
