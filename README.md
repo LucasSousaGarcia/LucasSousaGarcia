@@ -1,16 +1,27 @@
-## Hi there 👋
+# Lucas-Sousa-Garcia
 
-<!--
-**LucasSousaGarcia/LucasSousaGarcia** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# <u>*Bem Vindos ao meu GitHub!*</u>
 
-Here are some ideas to get you started:
+👾Me chamo, Lucas... mas pode me chamar de *Perivaldo*.
+🛠️Não tenho uma formação ainda, mas irei fazer Engenharia de Software...
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀Estou começando a fazer cursos de Programação na DIO. para poder me tornar um proficional logo e começa a viver o meu sonho!
+🎇Procuro sempre evoluir em qualquer parte da minha vida, para assim me tornar uma pessoa melhor a cada dia.
+
+❤️Sempre lembrem-se de viverem suas vidas com Paz e Tranquilidade em seus corações!
+
+
+
+## ALGUNS PROJETOS:
+
+#### Python:
+
+##### - [N.Corp LBC Bank](https://github.com/LucasSousaGarcia/N.Corp-LBC-Bank) - Uma simulação muito simples de um Banco usando personagens do jogo Limbus Company
+
+
+
+#### Javascript:
+
+##### - [Game Genius](https://github.com/LucasSousaGarcia/js_vanilla_games_genius) - O clássico jogo Genius ou Gênio feito usando CSS, HTML e Javascript
+
+
