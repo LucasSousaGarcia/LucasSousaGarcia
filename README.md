@@ -1,8 +1,4 @@
-# Lucas-Sousa-Garcia
-
 # ✨ <u>*Bem Vindos ao meu GitHub!*</u>🌟
-
-
 
 👾Me chamo, Lucas... mas pode me chamar de *Perivaldo*.
 🛠️Não tenho uma formação ainda, mas irei fazer Engenharia de Software...
@@ -26,10 +22,10 @@
 
 - [Game Genius](https://github.com/LucasSousaGarcia/js_vanilla_games_genius) - O clássico jogo Genius ou Gênio feito usando CSS, HTML e Javascript;
 
-- [Clima Tempo](https://github.com/LucasSousaGarcia/Clima-Tempo) - Um site, feito usando principalmente HTML e CSS, que mostra o clima em uma cidade pesquisada usando a API do _OpenWeather's_;
+- [Clima Tempo](https://github.com/LucasSousaGarcia/Clima-Tempo) - Um site, feito usando principalmente HTML e CSS, que mostra o clima em uma cidade pesquisada usando a API do **OpenWeather's**;
 
 - [Calculadora de Gorjeta](https://github.com/LucasSousaGarcia/Calculadora-de-Gorjeta) - Uma caculadora  Javascript, CSS e HTML que mostra quanto o garçon recebeu de gorjata em um pedido com base no atendimento.
   
   
-  
-  
+
+
