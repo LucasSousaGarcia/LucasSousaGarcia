@@ -3,7 +3,6 @@
 🛠️Não tenho uma formação ainda, mas irei fazer Engenharia de Software...  
 🚀Estou começando a fazer cursos de Programação na DIO. para poder me tornar um proficional logo e começa a viver o meu sonho!  
 🎇Procuro sempre evoluir em qualquer parte da minha vida, para assim me tornar uma pessoa melhor a cada dia.  
-❤️Sempre lembrem-se de viverem suas vidas com Paz e Tranquilidade em seus corações!  
 
 ---
 
@@ -19,6 +18,4 @@
 - [Clima Tempo](https://github.com/LucasSousaGarcia/Clima-Tempo) - Um site, feito usando principalmente HTML e CSS, que mostra o clima em uma cidade pesquisada usando a API do **OpenWeather's**;  
 - [Calculadora de Gorjeta](https://github.com/LucasSousaGarcia/Calculadora-de-Gorjeta) - Uma caculadora  Javascript, CSS e HTML que mostra quanto o garçon recebeu de gorjata em um pedido com base no atendimento.
   
-  
-
-
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Cherry+Bomb+One&size=45&letterSpacing=1&pause=1100&color=F70028&center=true&vCenter=true&random=true&width=2400&height=60&lines=+%E2%9D%A4%EF%B8%8F+Sempre+lembrem-se+de+viverem+suas+vidas+com+Paz+e+Tranqulidade+em+seus+cora%C3%A7%C3%B5es!+" alt="Typing SVG" /></a>
