@@ -1,7 +1,7 @@
 # ✨ <u>*Bem Vindos ao meu GitHub!*</u>🌟
 👾Me chamo, Lucas... mas pode me chamar de *Perivaldo*.  
 🛠️Não tenho uma formação ainda, mas irei fazer Engenharia de Software...  
-🚀Estou começando a fazer cursos de Programação na DIO. para poder me tornar um proficional logo e começa a viver o meu sonho!  
+🚀Estou começando a fazer cursos de Programação na DIO. para poder me tornar um profissional logo e começar a viver o meu sonho!  
 🎇Procuro sempre evoluir em qualquer parte da minha vida, para assim me tornar uma pessoa melhor a cada dia.  
 
 ---
